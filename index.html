@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="theme-color" content="#007bff" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>guess the word</title>
+  <link rel="stylesheet" href="css/all.css">
+  <link rel="stylesheet" href="css/bootstrap.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <div class="container">
+    <div class="main-content">
+      <div class="left-section">
+        <h1 class="title">guess the word</h1>
+
+        <!-- عرض المحاولات -->
+        <div class="attempts-display">
+          <div class="attempt">
+            <span class="attempt-label">try 1</span>
+            <div class="word-preview" id="preview-1"></div>
+          </div>
+          <div class="attempt">
+            <span class="attempt-label">try 2</span>
+            <div class="word-preview" id="preview-2"></div>
+          </div>
+          <div class="attempt">
+            <span class="attempt-label">try 3</span>
+            <div class="word-preview" id="preview-3"></div>
+          </div>
+          <div class="attempt">
+            <span class="attempt-label">try 4</span>
+            <div class="word-preview" id="preview-4"></div>
+          </div>
+          <div class="attempt">
+            <span class="attempt-label">try 5</span>
+            <div class="word-preview" id="preview-5"></div>
+          </div>
+          <div class="attempt">
+            <span class="attempt-label">try 6</span>
+            <div class="word-preview" id="preview-6"></div>
+          </div>
+        </div>
+
+        <!-- لوحة إدخال الحروف -->
+        <div class="input-display">
+          <div id="currentInput" class="current-input"></div>
+        </div>
+
+        <!-- أزرار التحكم -->
+        <div class="control-buttons">
+          <button class="btn btn-check" id="checkWordBtn">Check Word</button>
+          <button class="btn btn-reset" id="resetBtn">Reset</button>
+        </div>
+
+        <!-- رسالة النتيجة -->
+        <div id="resultMessage" class="result-message"></div>
+
+        <!-- footer -->
+        <div class="footer">guess the word game created by me</div>
+      </div>
+
+      <!-- Right Section - Key Colors -->
+      <div class="right-section">
+        <h2 class="key-colors-title">key colors</h2>
+        
+        <div class="color-key">
+          <div class="color-box correct"></div>
+          <span class="color-label">letter is correct and in place</span>
+        </div>
+
+        <div class="color-key">
+          <div class="color-box wrong-place"></div>
+          <span class="color-label">letter is correct but not in place</span>
+        </div>
+
+        <div class="color-key">
+          <div class="color-box wrong"></div>
+          <span class="color-label">letter is wrong</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+  <script src="js/all.js"></script>
+  <script src="js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
